@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>❤️ Someone Has Something To Ask You...</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<!-- Floating Hearts -->
+<div id="hearts"></div>
+
+<!-- Floating Petals -->
+<div id="petals"></div>
+
+<!-- ================= START PAGE ================= -->
+
+<div id="startPage" class="card">
+
+<h1 class="title">
+💕 Forever Proposal 💕
+</h1>
+
+<video
+class="catVideo"
+autoplay
+muted
+loop
+playsinline>
+
+<source src="1000182547.mp4" type="video/mp4">
+
+</video>
+
+<input
+type="text"
+id="yourName"
+placeholder="Yaha mera naaaam likhna❤️">
+
+<input
+type="text"
+id="theirName"
+placeholder="yaha apna naam likhna❤️">
+
+<button
+class="mainBtn"
+onclick="startProposal()">
+
+Start ❤️
+
+</button>
+
+</div>
+
+<!-- ================= PROPOSAL PAGE ================= -->
+
+<div id="proposalPage" class="card hidden">
+
+<video
+class="catVideo"
+autoplay
+muted
+loop
+playsinline>
+
+<source src="1000182547.mp4" type="video/mp4">
+
+</video>
+
+<h2 id="fromName"></h2>
+
+<h1 id="proposalText"></h1>
+
+<div id="buttonArea" class="buttonArea hidden">
+
+<button id="yesBtn">
+Yes ❤️
+</button>
+
+<button id="noBtn">
+No 💔
+</button>
+
+</div>
+
+</div>
+
+<!-- ================= SUCCESS PAGE ================= -->
+
+<div id="successPage" class="card hidden">
+
+<video
+class="catVideo"
+autoplay
+muted
+loop
+playsinline>
+
+<source src="1000182546.mp4" type="video/mp4">
+
+</video>
+
+<h1>YAYYYY!! ❤️🥳</h1>
+
+<h2 id="loveNames"></h2>
+
+<p class="message">
+
+You just made me the happiest person alive! ❤️
+
+<br><br>
+
+I promise to always support you,
+make you smile,
+care for you,
+and stay beside you forever.🌷🌹💗❤️
+
+</p>
+
+<button
+class="mainBtn"
+onclick="restart()">
+
+Replay 💕
+
+</button>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
